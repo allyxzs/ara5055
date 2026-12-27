@@ -1,0 +1,33 @@
+{
+ "n": 5055,
+ "name": "Kids Animation Planner",
+ "function": "Local kids animation planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#fffffc",
+ "layout": "strip",
+ "port": 50550,
+ "defaults": [
+  22.0,
+  5.5,
+  1.0,
+  7.0
+ ],
+ "result": [
+  16.5,
+  2.36,
+  12.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned kids' episodes",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"56\" r=\"34\" fill=\"none\" stroke=\"#fffffc\" stroke-width=\"6\"/><circle cx=\"48\" cy=\"50\" r=\"4\" fill=\"#fffffc\"/><circle cx=\"72\" cy=\"50\" r=\"4\" fill=\"#fffffc\"/><path d=\"M46 66 q14 12 28 0 M60 22 v-10 M34 32 l-8-8 M86 32 l8-8\" fill=\"none\" stroke=\"#fffffc\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
